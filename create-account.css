@@ -1,0 +1,167 @@
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.main-page{
+  height: 100vh;
+  background: #F0F1F2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 2em;
+}
+
+.main-page .form{
+  width: 50%;
+  background: white;
+  box-shadow: 0em 1em 2em 0.5em rgba(128, 128, 128, 0.5);
+}
+
+.main-page .form .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  background: #1B8EF2;
+  font-weight: bold;
+  font-size: 1.2em;
+  height: 10%;
+}
+
+.main-page .form .content{
+      display: flex;
+      flex-direction: column;
+      padding: 1.5em 1em 2em 1em;
+}
+
+.main-page .form .content .first-part , .second-part ,.third-part,.fourth-part{
+  display: flex;
+  flex-direction: row;
+  gap: 1em;
+}
+
+.main-page .form .content label{
+  color: #1B8EF2;
+  font-weight: bold;
+}
+
+.main-page .form .content input:not(.gender1 , .gender2){
+  border-radius: 0.5em;
+  font-size: 0.55em;
+  font-weight: 900;
+  border: 0.03em solid rgb(206, 202, 202);
+  color: #1B8EF2;
+  margin-bottom: 2.5em;
+  width: 100%;
+  padding: 0.8em;
+  margin-top: 0.5em;
+}
+
+.main-page .form .content input:focus{
+    outline: 0.2em solid  #1B8EF2;
+}
+
+
+.main-page .form .content .fourth-part .gender1{
+    color: gray;
+    font-weight: bold;
+    display: flex;
+    flex-direction: row;
+    width: 22%;
+    margin-top: 0.5em;
+    font-size: 0.9em;
+}
+
+.main-page .form .content .fourth-part .gender2{
+    display: flex;
+    flex-direction: row;
+    color: gray;
+    width: 20%;
+}
+
+.main-page .form .content div{
+  width: 50%;
+}
+
+.main-page .form .content .fourth-part .birthdate{ 
+font-size: 1em;
+padding: 0.4em;
+margin-bottom: 0.7em;
+}
+
+
+.main-page .form .content section button{
+  color: white;
+  background: #1570BF;
+  font-weight: bold;
+  border: transparent;
+  border-radius: 0.5em;
+  padding: 0.7em;
+  cursor: pointer;
+  font-size: 0.7em;
+}
+
+@media  screen and (max-width:992px) {
+  
+.main-page{
+  height: auto;
+  padding-bottom: 2em;
+}
+
+  .main-page .form .content{
+    display: flex;
+    flex-direction: column;
+  }
+
+  .main-page .form{
+    width: 80%;
+  }
+
+    .main-page .form .title{
+      height: 10vh;
+      font-size: 2em;
+    }
+
+      .main-page .form .content{
+        padding-top: 2em;
+        gap: 0.8em;
+      }
+
+  .main-page .form .content .first-part , .second-part ,.third-part,.fourth-part{
+  display: flex;
+  flex-direction:column;
+}
+  .main-page .form .content div:not(.gender-div) {
+    width: 100%;
+  }
+
+    .main-page .form .content input:not(.gender){
+      padding: 1.2em;
+      font-size: 0.6em;
+    }
+
+
+
+    .main-page .form .content .fourth-part .birthdate{ 
+     font-size: 1.3em;
+     margin-top:0.5em;
+}
+    .main-page .form .content section button{
+      font-size: 0.9em;
+      padding: 0.9em;
+    }
+
+      .main-page .form .content input:not(.gender, .birthdate){
+        margin-bottom: 1.5em;
+        }
+
+        .main-page .form .content .fourth-part .gender1{
+          width: 16%;
+        }
+
+        .main-page .form .content .fourth-part .gender2{
+          width: 20%;
+        }
+}
